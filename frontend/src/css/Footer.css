@@ -1,0 +1,23 @@
+footer {
+  padding: 10px 100px 20px;
+  background-color: #cecece;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 25px;
+  margin-top: 40px;
+  padding-right: 20px;
+}
+
+.footer-text {
+  padding: 0 100px;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.logout {
+  background-color: #7388ff;
+  color: white;
+}
